@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Hub</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background: #f4f8ff;
+        color:#333;
+    }
+
+    header{
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    nav{
+        background:#1e3c72;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        color:#ffd700;
+    }
+
+    .hero{
+        text-align:center;
+        padding:60px 20px;
+        background:white;
+    }
+
+    .hero h2{
+        color:#1e3c72;
+        font-size:40px;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:18px;
+        color:#666;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:20px;
+        padding:12px 25px;
+        background:#4facfe;
+        color:white;
+        text-decoration:none;
+        border-radius:25px;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#1e90ff;
+    }
+
+    .subjects{
+        padding:50px 20px;
+    }
+
+    .subjects h2{
+        text-align:center;
+        margin-bottom:30px;
+        color:#1e3c72;
+    }
+
+    .cards{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .card{
+        background:white;
+        width:250px;
+        padding:20px;
+        border-radius:15px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        text-align:center;
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-8px);
+    }
+
+    .card h3{
+        color:#4facfe;
+        margin-bottom:10px;
+    }
+
+    footer{
+        background:#1e3c72;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:30px;
+    }
+
+    @media(max-width:768px){
+        .cards{
+            flex-direction:column;
+            align-items:center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>📚 Study Hub</h1>
+    <p>Learn, Practice, and Achieve Success</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Subjects</a>
+    <a href="#">Notes</a>
+    <a href="#">Quizzes</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Study Hub</h2>
+    <p>Your one-stop platform for learning and exam preparation.</p>
+    <a href="#" class="btn">Start Learning</a>
+</section>
+
+<section class="subjects">
+    <h2>Popular Subjects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Practice formulas, algebra, geometry, and more.</p>
+        </div>
+
+        <div class="card">
+            <h3>Science</h3>
+            <p>Explore physics, chemistry, and biology topics.</p>
+        </div>
+
+        <div class="card">
+            <h3>English</h3>
+            <p>Improve grammar, writing, and vocabulary skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer</h3>
+            <p>Learn coding, web development, and technology.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Study Hub | Designed for Students</p>
+</footer>
+
+</body>
+</html>
